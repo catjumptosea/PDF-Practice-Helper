@@ -1,0 +1,30 @@
+{
+  "name": "pdf-quiz-helper",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc -b",
+    "smoke": "node scripts/smoke.mjs && node scripts/smoke-short.mjs && node scripts/direct-drag.mjs && node scripts/insert-stability.mjs && node scripts/page-to-table-link.mjs && node scripts/row-drag.mjs && node scripts/sort-by-position.mjs && node scripts/ctrl-wheel-zoom.mjs && node scripts/confirm-on-outside.mjs && node scripts/edit-override.mjs && node scripts/select-vs-edit.mjs && node scripts/create-top-left.mjs && node scripts/sticky-group-header.mjs",
+    "sample": "python scripts/make_sample_pdf.py samples/sample-exam.pdf"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.4.149",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12",
+    "vite-plugin-static-copy": "^3.1.4",
+    "vitest": "^3.2.4"
+  }
+}

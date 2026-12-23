@@ -1,0 +1,11 @@
+node_modules
+dist
+*.local
+*.tsbuildinfo
+.pnpm-store
+.DS_Store
+coverage
+samples/*.png
+samples/*-report.json
+samples/exported.md
+samples/pw-state.txt

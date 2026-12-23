@@ -1,0 +1,27 @@
+{
+  "steps": [
+    {
+      "name": "未选中时按住即可拖动",
+      "ok": true,
+      "before": {
+        "x": 396,
+        "y": 279
+      },
+      "after": {
+        "x": 436,
+        "y": 339
+      },
+      "deselectedBeforeDrag": true
+    },
+    {
+      "name": "拖动后不误建输入点",
+      "ok": true
+    },
+    {
+      "name": "异常",
+      "ok": false,
+      "error": "locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.short-editor')\u001b[22m\n"
+    }
+  ],
+  "logs": []
+}

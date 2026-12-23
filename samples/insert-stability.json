@@ -1,0 +1,73 @@
+{
+  "steps": [
+    {
+      "name": "准备 3 行数据",
+      "ok": true
+    },
+    {
+      "name": "悬停时显示插入按钮",
+      "ok": true
+    },
+    {
+      "name": "悬停插入按钮时其它行不位移",
+      "ok": true,
+      "before": [
+        398,
+        443,
+        488
+      ],
+      "hovered": [
+        398,
+        443,
+        488
+      ]
+    },
+    {
+      "name": "插入后原有答案顺序保持",
+      "ok": true,
+      "existingOrder": [
+        "A",
+        "B",
+        "C"
+      ],
+      "keptAnswers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "name": "插入后仅上方行位置不变（下方行合理下移）",
+      "ok": true,
+      "before": [
+        398,
+        443,
+        488
+      ],
+      "after": [
+        398,
+        443,
+        488,
+        533
+      ]
+    },
+    {
+      "name": "点击插入按钮时按钮本身没有跳动",
+      "ok": true
+    },
+    {
+      "name": "组标题下方插入：标题高度不变且按钮可点",
+      "ok": true,
+      "headerBefore": {
+        "top": 351,
+        "height": 39
+      },
+      "headerAfter": {
+        "top": 351,
+        "height": 39
+      },
+      "buttonTop": 384
+    }
+  ],
+  "logs": []
+}

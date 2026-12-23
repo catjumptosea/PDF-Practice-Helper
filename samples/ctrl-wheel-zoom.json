@@ -1,0 +1,72 @@
+{
+  "steps": [
+    {
+      "name": "Ctrl+滚轮放大页面",
+      "ok": true,
+      "baseLabel": "100%",
+      "afterLabel": "112%",
+      "baseWidth": 595,
+      "afterWidth": 667
+    },
+    {
+      "name": "阻止浏览器默认缩放",
+      "ok": true,
+      "before": {
+        "rootWidth": 1440,
+        "scrollWidth": 1005,
+        "clientWidth": 1005
+      },
+      "after": {
+        "rootWidth": 1440,
+        "scrollWidth": 1005,
+        "clientWidth": 1005
+      }
+    },
+    {
+      "name": "缩放以指针为基准，内容不跳走",
+      "ok": true,
+      "afterScrollTop": 32
+    },
+    {
+      "name": "缩放后容器可横向滚动容纳页面",
+      "ok": true,
+      "after": {
+        "rootWidth": 1440,
+        "scrollWidth": 1005,
+        "clientWidth": 1005
+      },
+      "afterWidth": 667
+    },
+    {
+      "name": "Ctrl+滚轮向下缩小页面",
+      "ok": true,
+      "afterWidth": 667,
+      "zoomOutWidth": 595
+    },
+    {
+      "name": "普通滚轮保持滚动，不触发缩放",
+      "ok": true,
+      "topBeforeNormal": 0,
+      "topAfter": 300,
+      "labelBeforeNormal": "100%",
+      "labelAfter": "100%"
+    },
+    {
+      "name": "工具栏缩放按钮不受影响",
+      "ok": true
+    },
+    {
+      "name": "放大后点选坐标仍准确",
+      "ok": true,
+      "expected": {
+        "x": 0.4,
+        "y": 0.3
+      },
+      "actual": {
+        "x": 0.4,
+        "y": 0.273
+      }
+    }
+  ],
+  "logs": []
+}

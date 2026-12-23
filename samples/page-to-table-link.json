@@ -1,0 +1,43 @@
+{
+  "steps": [
+    {
+      "name": "准备 6 行数据",
+      "ok": true
+    },
+    {
+      "name": "点击页面答案 → 表格对应行高亮",
+      "ok": true,
+      "afterFifth": {
+        "answer": "A",
+        "visible": true,
+        "top": 535
+      }
+    },
+    {
+      "name": "高亮行自动滚动到可见区域",
+      "ok": true,
+      "afterFifth": {
+        "answer": "A",
+        "visible": true,
+        "top": 535
+      }
+    },
+    {
+      "name": "切换点击 → 高亮转移到新行",
+      "ok": true,
+      "afterSecond": {
+        "answer": "B",
+        "visible": true,
+        "top": 400
+      }
+    },
+    {
+      "name": "点击空白 → 两侧同时取消高亮",
+      "ok": true,
+      "selected": null,
+      "anchorsSelected": 0,
+      "pending": 0
+    }
+  ],
+  "logs": []
+}

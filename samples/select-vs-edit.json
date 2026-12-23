@@ -1,0 +1,91 @@
+{
+  "steps": [
+    {
+      "name": "单选题单击后选中",
+      "ok": true,
+      "active": "i_1_imui",
+      "editing": null
+    },
+    {
+      "name": "单选题单击后按键不进入编辑",
+      "ok": true,
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "name": "单选题双击进入编辑",
+      "ok": true
+    },
+    {
+      "name": "单选题编辑后答案更新",
+      "ok": true,
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "name": "判断题单击后按键不进入编辑",
+      "ok": true,
+      "answers": [
+        "Y"
+      ]
+    },
+    {
+      "name": "判断题双击编辑后答案更新",
+      "ok": true,
+      "answers": [
+        "N"
+      ]
+    },
+    {
+      "name": "多选题单击后按键不进入编辑",
+      "ok": true,
+      "answers": [
+        "AB"
+      ]
+    },
+    {
+      "name": "多选题双击编辑后输入替换",
+      "ok": true,
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "name": "排序题单击后按键不进入编辑",
+      "ok": true,
+      "answers": [
+        "3124"
+      ]
+    },
+    {
+      "name": "排序题双击编辑后可追加，重复数字提交时提示",
+      "ok": true,
+      "answers": [
+        ""
+      ],
+      "toast": "排序数字不能重复"
+    },
+    {
+      "name": "简答题单击后不出现编辑框",
+      "ok": true
+    },
+    {
+      "name": "简答题单击后仍选中",
+      "ok": true
+    },
+    {
+      "name": "简答题双击后出现编辑框",
+      "ok": true
+    },
+    {
+      "name": "简答题编辑后内容更新",
+      "ok": true,
+      "answers": [
+        "第二次"
+      ]
+    }
+  ],
+  "logs": []
+}
